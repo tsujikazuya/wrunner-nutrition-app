@@ -1,0 +1,99 @@
+[
+    {
+        "id": "i1",
+        "store_id": "s1",
+        "nutrition_id": "n1",
+        "name": "国産 鶏むね肉",
+        "price": 68,
+        "unit": "100g",
+        "category": "Meat",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i2",
+        "store_id": "s1",
+        "nutrition_id": "n3",
+        "name": "ほうれん草",
+        "price": 98,
+        "unit": "1束",
+        "amount_g": 200,
+        "category": "Vegetable",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i3",
+        "store_id": "s2",
+        "nutrition_id": "n2",
+        "name": "新鮮 豚レバー",
+        "price": 128,
+        "unit": "100g",
+        "category": "Meat",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i4",
+        "store_id": "s2",
+        "nutrition_id": "n4",
+        "name": "絹ごし豆腐",
+        "price": 78,
+        "unit": "1パック (300g)",
+        "amount_g": 300,
+        "category": "Soy",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i5",
+        "store_id": "s3",
+        "nutrition_id": "n5",
+        "name": "卵 (10個入)",
+        "price": 198,
+        "unit": "1パック",
+        "amount_g": 600,
+        "category": "Egg",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i6",
+        "store_id": "s3",
+        "nutrition_id": "n7",
+        "name": "ブロッコリー",
+        "price": 128,
+        "unit": "1株",
+        "amount_g": 300,
+        "category": "Vegetable",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i7",
+        "store_id": "s4",
+        "nutrition_id": "n8",
+        "name": "塩銀鮭",
+        "price": 158,
+        "unit": "1切れ",
+        "amount_g": 80,
+        "category": "Fish",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i8",
+        "store_id": "s4",
+        "nutrition_id": "n9",
+        "name": "納豆 (3パック)",
+        "price": 88,
+        "unit": "1パック",
+        "amount_g": 135,
+        "category": "Soy",
+        "flyer_date": "2026-02-14"
+    },
+    {
+        "id": "i9",
+        "store_id": "s1",
+        "nutrition_id": "n10",
+        "name": "低脂肪乳",
+        "price": 188,
+        "unit": "1000ml",
+        "amount_g": 1000,
+        "category": "Dairy",
+        "flyer_date": "2026-02-14"
+    }
+]

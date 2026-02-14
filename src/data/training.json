@@ -1,0 +1,62 @@
+[
+    {
+        "id": "t1",
+        "name": "ジョギング (ゆっくり)",
+        "mets": 7.0,
+        "description": "会話ができるペース (7-8分/km)",
+        "nutrient_burn_factor": {
+            "energy": 1.0,
+            "protein": 1.0,
+            "iron": 1.0,
+            "calcium": 1.0
+        }
+    },
+    {
+        "id": "t2",
+        "name": "LSD (長くゆっくり)",
+        "mets": 8.0,
+        "description": "長い距離を一定のペースで",
+        "nutrient_burn_factor": {
+            "energy": 1.1,
+            "protein": 1.2,
+            "iron": 1.5,
+            "calcium": 1.1
+        }
+    },
+    {
+        "id": "t3",
+        "name": "ペース走 (テンポ走)",
+        "mets": 10.0,
+        "description": "ややきついペース (閾値走)",
+        "nutrient_burn_factor": {
+            "energy": 1.2,
+            "protein": 1.3,
+            "iron": 1.8,
+            "calcium": 1.0
+        }
+    },
+    {
+        "id": "t4",
+        "name": "インターバル走",
+        "mets": 12.0,
+        "description": "高強度のダッシュと休息の繰り返し",
+        "nutrient_burn_factor": {
+            "energy": 1.3,
+            "protein": 1.5,
+            "iron": 2.0,
+            "calcium": 1.0
+        }
+    },
+    {
+        "id": "t5",
+        "name": "完全休養",
+        "mets": 1.0,
+        "description": "トレーニングなし",
+        "nutrient_burn_factor": {
+            "energy": 1.0,
+            "protein": 1.0,
+            "iron": 1.0,
+            "calcium": 1.0
+        }
+    }
+]
